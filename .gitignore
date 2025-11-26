@@ -1,0 +1,22 @@
+# Terraform
+.terraform/
+.terraform.lock.hcl
+terraform.tfvars
+tfplan
+*.tfstate
+*.tfstate.*
+
+# Local files
+.DS_Store
+.idea/
+*.swp
+*.swo
+*~
+.vscode/
+
+# Logs
+*.log
+
+# SSH Keys
+*.pem
+*.pub
